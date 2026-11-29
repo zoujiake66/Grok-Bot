@@ -73,5 +73,64 @@
     "tags": ["技巧", "X 运营"],
     "engagement": null,
     "collectedAt": "2026-11-16"
+  },
+  {
+    "title": "Grok Bot 官方 19 份实战指南汇总",
+    "summary": "中文整理贴，汇总 Grok Bot 官方发布的 19 份免费实战指南，按入门、销售、营销、工程等分类，每份都有真实的 bot 配置和 routine 做法。",
+    "author": "GaoShanZkk",
+    "url": "https://x.com/GaoShanZkk/status/2126564203913974083",
+    "publishedAt": "2026-11-28",
+    "tags": ["玩法合集"],
+    "engagement": {
+      "likes": 1696,
+      "reposts": 369,
+      "views": 127680
+    },
+    "collectedAt": "2026-11-29",
+    "note": "官方原始页面：https://x.ai/bot/guides"
+  },
+  {
+    "title": "用 Tailscale 把任务交给 Hermes",
+    "summary": "用 Tailscale 私有网络把 Grok Bot 连到自己 VPS 上的 Hermes agent：两边装 Tailscale，在 Grok Bot 里装插件后告诉它机器名，就能把任务交给 Hermes，也能省用量。单向连接，Hermes 不能反过来给 Grok Bot 派任务。",
+    "author": "aymanemsi",
+    "url": "https://x.com/aymanemsi/status/2125950183099801639",
+    "publishedAt": "2026-11-26",
+    "tags": ["技巧", "多 agent 协作"],
+    "engagement": {
+      "likes": 1324,
+      "reposts": 75,
+      "views": 103335
+    },
+    "collectedAt": "2026-11-29",
+    "note": "需要 Tailscale 账号."
+  },
+  {
+    "title": "用 Alexa 跟 Grok Bot 对话",
+    "summary": "用 Alexa（Echo Dot）跟 Grok Bot 对话：注册免费的亚马逊开发者账号，部署开源桥接仓库 alexa-grok-bot-skill（跑在 Cloudflare 上），在 Grok Bot 里建一个 webhook 触发的 routine，再创建自定义 Alexa skill。",
+    "author": "skpnky",
+    "url": "https://x.com/skpnky/status/2126336222859514258",
+    "publishedAt": "2026-11-27",
+    "tags": ["routine", "自动化"],
+    "engagement": {
+      "likes": 70,
+      "reposts": 2,
+      "views": 6413
+    },
+    "collectedAt": "2026-11-29",
+    "note": "用第三方开源仓库，比较耗用量."
+  },
+  {
+    "title": "清掉没用过的 skill 和 routine",
+    "summary": "作者审查了自己 30 天的 Grok Bot 配置，找出 8 个没用过的 skill 和 2 个没用过的 routine；清理它们主要是为了提高准确率而不只是省用量，因为整个 bot 团队共用一个 skill 库。",
+    "author": "Michael_Fenech_",
+    "url": "https://x.com/Michael_Fenech_/status/2125254615470162065",
+    "publishedAt": "2026-11-24",
+    "tags": ["技巧"],
+    "engagement": {
+      "likes": 28,
+      "reposts": 3,
+      "views": 3116
+    },
+    "collectedAt": "2026-11-29"
   }
 ]
