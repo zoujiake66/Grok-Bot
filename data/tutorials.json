@@ -75,18 +75,18 @@
     "collectedAt": "2026-11-16"
   },
   {
-    "title": "Grok Bot 官方 19 份实战指南汇总",
-    "summary": "中文整理贴，汇总 Grok Bot 官方发布的 19 份免费实战指南，按入门、销售、营销、工程等分类，每份都有真实的 bot 配置和 routine 做法。",
-    "author": "GaoShanZkk",
-    "url": "https://x.com/GaoShanZkk/status/2126564203913974083",
-    "publishedAt": "2026-11-28",
-    "tags": ["玩法合集"],
+    "title": "官方 Grok Bot 指南合集（29 篇，按部门分类）",
+    "summary": "官方 Grok Bot 指南从 19 篇扩到 29 篇，新增语音 Bot、创始人、管理员、Granola 等 10 篇，按部门列出全部链接。",
+    "author": "wtf4uk",
+    "url": "https://x.com/wtf4uk/status/2128903471575261237",
+    "publishedAt": "2026-12-04",
+    "tags": ["官方指南", "合集"],
     "engagement": {
-      "likes": 1696,
-      "reposts": 369,
-      "views": 127680
+      "likes": 244,
+      "reposts": 30,
+      "views": 31248
     },
-    "collectedAt": "2026-11-29",
+    "collectedAt": "2026-12-06",
     "note": "官方原始页面：https://x.ai/bot/guides"
   },
   {
@@ -132,5 +132,48 @@
       "views": 3116
     },
     "collectedAt": "2026-11-29"
+  },
+  {
+    "title": "把定时 routine 改成事件触发",
+    "summary": "1.4.0 起 routine 可以由 Gmail、Slack、GitHub PR、webhook 等事件触发，不用再定时空跑。对 Bot 说一句「update my routines」，它会把等邮件的定时 routine 改成 Gmail 触发；官方 HR routine 从每天 285 次检查降到 12 次运行。",
+    "author": "iiiichigo_chan",
+    "url": "https://x.com/iiiichigo_chan/status/2128176744838361381",
+    "publishedAt": "2026-12-02",
+    "tags": ["routine", "省用量"],
+    "engagement": {
+      "likes": 97,
+      "reposts": 3,
+      "views": 14931
+    },
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "title": "读完官方指南后的 6 个新习惯（附 12 个用法续篇）",
+    "summary": "让 Bot 读完官方指南后新加的 6 个习惯：同一处纠正两次就存成规则；同一需求问三次就主动提出改进；从你改过的邮件草稿里学习；浏览器操作过一次后改用更省的方式；新 routine 加到已有的 Bot 上；让 Bot 自评并给出改进建议。续篇又列了 12 个官方指南里的用法。",
+    "author": "CarolinaDill",
+    "url": "https://x.com/CarolinaDill/status/2128188898819932375",
+    "publishedAt": "2026-12-02",
+    "tags": ["习惯", "官方指南"],
+    "engagement": {
+      "likes": 66,
+      "reposts": 2,
+      "views": 10041
+    },
+    "collectedAt": "2026-12-06",
+    "note": "续篇：https://x.com/CarolinaDill/status/2129215459824210072"
+  },
+  {
+    "title": "先读指南，再让 Bot 推荐先搭哪个",
+    "summary": "先让 Bot 读官方指南，再告诉它你的业务和目标，然后让它推荐先搭哪个 Bot，并写出完整 Prompt。",
+    "author": "slashui",
+    "url": "https://x.com/slashui/status/2127753819962634695",
+    "publishedAt": "2026-12-01",
+    "tags": ["入门", "Prompt"],
+    "engagement": {
+      "likes": 112,
+      "reposts": 19,
+      "views": 8105
+    },
+    "collectedAt": "2026-12-06"
   }
 ]
