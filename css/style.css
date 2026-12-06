@@ -305,6 +305,7 @@ h1 {
   font-size: 15px;
   font-weight: 700;
   line-height: 1.65;
+  overflow-wrap: anywhere;
 }
 
 .card-foot {
