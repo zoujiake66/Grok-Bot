@@ -175,5 +175,75 @@
       "views": 8105
     },
     "collectedAt": "2026-12-06"
+  },
+  {
+    "title": "把 Grok Bot 绑到 iPhone 操作按钮（Action Button）",
+    "summary": "用 8 张图讲怎么把 Grok Bot 绑到 iPhone 的操作按钮（Action Button）上，按一下就能让它购物、改日历、打电话、退订阅。",
+    "author": "ScottyBeamIO",
+    "url": "https://x.com/ScottyBeamIO/status/2131123536458850477",
+    "publishedAt": "2026-12-10",
+    "tags": ["iPhone", "快捷操作"],
+    "engagement": {
+      "likes": 232,
+      "reposts": 17,
+      "views": 28182
+    },
+    "collectedAt": "2026-12-13"
+  },
+  {
+    "title": "把 Obsidian 接成 Grok Bot 的长期记忆库",
+    "summary": "把 Obsidian 接成 Grok Bot 的长期记忆和「第二大脑」笔记系统的完整配置方法。",
+    "author": "aiedge_",
+    "url": "https://x.com/aiedge_/status/2130686548488405295",
+    "publishedAt": "2026-12-09",
+    "tags": ["Obsidian", "记忆"],
+    "engagement": {
+      "likes": 136,
+      "reposts": 10,
+      "views": 71296
+    },
+    "collectedAt": "2026-12-13"
+  },
+  {
+    "title": "官方免费课程 Grok University 学习路线（21 课）",
+    "summary": "官方 Grok University 免费课程上线（共 21 门，学完有徽章），作者整理了推荐学习顺序：先学 Grok Bot 入门，再看 Best Practices 里的 20 条技巧，然后是营销课等。",
+    "author": "distortgeekin",
+    "url": "https://x.com/distortgeekin/status/2129931531661537569",
+    "publishedAt": "2026-12-07",
+    "tags": ["官方课程", "入门"],
+    "engagement": {
+      "likes": 160,
+      "reposts": 15,
+      "views": 10823
+    },
+    "collectedAt": "2026-12-13"
+  },
+  {
+    "title": "精选 10 条最受欢迎的 Grok Bot 实用技巧",
+    "summary": "作者从自己分享过的几百条 Grok Bot 技巧里挑出最受欢迎的 10 条，附带完整 Prompt，无推广。",
+    "author": "Michael_Fenech_",
+    "url": "https://x.com/Michael_Fenech_/status/2131869610878407156",
+    "publishedAt": "2026-12-12",
+    "tags": ["技巧", "Prompt"],
+    "engagement": {
+      "likes": 21,
+      "reposts": 0,
+      "views": 4913
+    },
+    "collectedAt": "2026-12-13"
+  },
+  {
+    "title": "搭一个「工具私教」Bot 学 Docker / Git / SQL",
+    "summary": "建一个「工具私教」Bot 来学 Docker、Git、SQL 等新工具：每天 30 分钟，排 7 天计划，每天一个小任务，做完小测验，每周日复盘。",
+    "author": "alohaproxy",
+    "url": "https://x.com/alohaproxy/status/2131230813777973307",
+    "publishedAt": "2026-12-11",
+    "tags": ["学习", "工作流"],
+    "engagement": {
+      "likes": 54,
+      "reposts": 2,
+      "views": 1060
+    },
+    "collectedAt": "2026-12-13"
   }
 ]
