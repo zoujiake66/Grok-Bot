@@ -245,5 +245,64 @@
       "views": 1060
     },
     "collectedAt": "2026-12-13"
+  },
+  {
+    "title": "用好 Grok Bot 又不烧光每周额度的省用量指南",
+    "summary": "系统梳理每周额度被哪些隐藏消耗吃掉（高频轮询 routine、多 Bot 在群里互相回复、模糊指令、共享 Grok Build 额度等），并给出对应的省额度配置方法。",
+    "author": "0xg4tsby",
+    "url": "https://x.com/0xg4tsby/status/2133653633270980659",
+    "publishedAt": "2026-12-17",
+    "tags": ["省用量", "技巧"],
+    "engagement": {
+      "likes": 69,
+      "reposts": 1,
+      "views": 26601
+    },
+    "collectedAt": "2026-12-20"
+  },
+  {
+    "title": "把 Grok Bot 当总指挥，本机调用 Claude Code 和 Codex",
+    "summary": "解决不能直接选模型的本机方案：把 Grok Bot 当总指挥，在 Mac 上通过命令行调用 Claude Code 和 Codex 写长文，再结合 HTML 幻灯片和 skill 让多个模型配合。",
+    "author": "MichaelHyatt",
+    "url": "https://x.com/MichaelHyatt/status/2133578127867605219",
+    "publishedAt": "2026-12-17",
+    "tags": ["多模型", "工作流"],
+    "engagement": {
+      "likes": 26,
+      "reposts": 2,
+      "views": 3999
+    },
+    "collectedAt": "2026-12-20",
+    "note": "需要自备第三方订阅（如 Claude Max、ChatGPT）并在本机配置对应 CLI。"
+  },
+  {
+    "title": "在 Grok Bot 电脑上接入 PAL MCP，让多个模型互相审核",
+    "summary": "在 Grok Bot 的电脑上把开源 PAL MCP（原 Zen MCP）接成自定义连接器，让 Gemini、GPT、Claude 在同一个 Bot 里互相审核、做 PR 审查，并总结了常见的坑。",
+    "author": "mintzdev",
+    "url": "https://x.com/mintzdev/status/2132773407947145715",
+    "publishedAt": "2026-12-15",
+    "tags": ["MCP", "多模型"],
+    "engagement": {
+      "likes": 24,
+      "reposts": 2,
+      "views": 13511
+    },
+    "collectedAt": "2026-12-20",
+    "note": "使用开源第三方 PAL MCP，需自备第三方模型或 OpenRouter 的 API Key（按量计费）。"
+  },
+  {
+    "title": "搭 Grok Bot 团队的 12 个开源 GitHub 项目合集",
+    "summary": "汇总 12 个用来搭 Grok Bot 团队的开源项目，包括总管规则、角色模板、技能包、Mac iMessage 技能、命令行工具和省 token 指南。",
+    "author": "0xMorlex",
+    "url": "https://x.com/0xMorlex/status/2134352253901230197",
+    "publishedAt": "2026-12-19",
+    "tags": ["开源", "合集"],
+    "engagement": {
+      "likes": 31,
+      "reposts": 4,
+      "views": 1105
+    },
+    "collectedAt": "2026-12-20",
+    "note": "第三方开源仓库合集，使用或授权前请自行评估代码安全性与维护状态。"
   }
 ]
