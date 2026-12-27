@@ -304,5 +304,34 @@
     },
     "collectedAt": "2026-12-20",
     "note": "第三方开源仓库合集，使用或授权前请自行评估代码安全性与维护状态。"
+  },
+  {
+    "title": "「自我改进」Grok Bot 团队模板与运维资料索引",
+    "summary": "整理一套「自我改进」型 Grok Bot 免费模板和参考资料，包含 Dr Eggbot、RSI、Fleet Improver、Sergeant Major、Skeptic、Memory Janitor、Workflow Builder 及 grok-bot-evals 评测仓库，可用于规则整理、团队巡检、打分和记忆清理。",
+    "author": "danysvnt",
+    "url": "https://x.com/danysvnt/status/2135876522162418068",
+    "publishedAt": "2026-12-24",
+    "tags": ["模板", "多 agent 协作"],
+    "engagement": {
+      "likes": 1892,
+      "reposts": 97,
+      "views": 357049
+    },
+    "collectedAt": "2026-12-27",
+    "note": "原帖开头措辞偏夸张，仅取模板与资料索引价值；安装第三方分享模板前请自行核对规则。"
+  },
+  {
+    "title": "用高标准基准让 Grok Bot 毫不留情地审计你的配置",
+    "summary": "反附和审计技巧：先把官方指南、Marketplace 优秀 Bot、核心团队分享和收藏文章喂给 Grok Bot 当高标准基准，再让它严格审查你自己的配置并找出漏洞，避免它只会顺着夸你。",
+    "author": "kloss_xyz",
+    "url": "https://x.com/kloss_xyz/status/2134689892848529487",
+    "publishedAt": "2026-12-20",
+    "tags": ["技巧", "Prompt"],
+    "engagement": {
+      "likes": 72,
+      "reposts": 4,
+      "views": 7744
+    },
+    "collectedAt": "2026-12-27"
   }
 ]
